@@ -7,7 +7,7 @@
   <br/><br/>
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2400&pause=700&color=60A5FA&center=true&vCenter=true&width=700&height=55&lines=Hey%2C+I'm+Amos+Anand;Web+Developer+%7C+Software+Builder;AI+Automation+%7C+SaaS+Explorer;Building+digital+products+with+purpose" alt="Animated introduction typing text" /></a>
   <br/>
-  <a href="https://builtwithamos.great-site.net/"><img src="https://img.shields.io/badge/PORTFOLIO-00B4D8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://portfolio-nine-wine-pvfkm3d3dg.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-00B4D8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/BuiltByAmos-1801?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-111827?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
   <img src="https://komarev.com/ghpvc/?username=BuiltByAmos-1801&style=for-the-badge&color=6366f1&label=PROFILE+VIEWS" alt="Profile views" />
   <br/><br/>
