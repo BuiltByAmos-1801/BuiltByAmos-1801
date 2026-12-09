@@ -3,8 +3,15 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #020617;
+    background-color: #050811;
     color: #e2e8f0;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
   }
 }
 

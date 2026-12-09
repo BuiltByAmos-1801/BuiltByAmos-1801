@@ -89,14 +89,11 @@ export function ContributionSnake() {
   return (
     <div className="rounded-xl border border-slate-800 bg-[#0d1117] p-4 sm:p-5">
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-        <div className="flex items-center gap-2.5">
-          <span className="h-2.5 w-2.5 rounded-full bg-[#00e5ff] shadow-[0_0_8px_#00e5ff]" />
-          <span className="font-mono text-xs font-medium text-slate-300">
-            Contribution Flow Snake · Platane/snk Dark Palette
-          </span>
-        </div>
+        <span className="font-mono text-xs font-medium text-slate-300">
+          Contribution Flow Snake · Dark Grid Simulation
+        </span>
         <div className="flex items-center gap-2">
-          <span className="font-mono text-xs text-slate-400">
+          <span className="font-mono text-xs tabular-nums text-slate-400">
             {eatenCount} cells cleared
           </span>
           <button

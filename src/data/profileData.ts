@@ -1,5 +1,5 @@
 export interface FocusArea {
-  icon: string;
+  icon: 'globe' | 'layers' | 'bot' | 'rocket';
   title: string;
   detail: string;
 }
@@ -26,14 +26,70 @@ export interface WorkflowInfo {
   summary: string;
 }
 
-export const PROFILE = {
+export interface WidgetToggles {
+  showProfileViews: boolean;
+  showMetricsSvg: boolean;
+  showGitHubStats: boolean;
+  showStreakStats: boolean;
+  showTrophies: boolean;
+  showActivityGraph: boolean;
+  showContributionSnake: boolean;
+}
+
+export interface ProfileState {
+  name: string;
+  brand: string;
+  handle: string;
+  motto: string;
+  tagline: string;
+  avatarSource: string; // URL, /images/..., or data:image/...
+  readmeImageRef: string; // Path or URL written into README.md
+  useAnimatedAvatarRing: boolean;
+  typingLines: string[];
+  links: {
+    portfolio: string;
+    projects: string;
+    website: string;
+    github: string;
+  };
+  aboutSummary: string;
+  focusAreas: FocusArea[];
+  techStack: TechItem[];
+  featuredBuilds: FeaturedBuild[];
+  currentDirection: string[];
+  widgets: WidgetToggles;
+}
+
+export const AVATAR_PRESETS = [
+  {
+    id: 'amos-bba',
+    label: 'Amos BBA Portrait',
+    src: '/images/AmosBBA.png',
+    readmePath: './images/AmosBBA.png',
+  },
+  {
+    id: 'main-author',
+    label: 'Main Author Photo',
+    src: '/images/MainAuthorAmos.png',
+    readmePath: './images/MainAuthorAmos.png',
+  },
+  {
+    id: 'github-avatar',
+    label: 'GitHub Account Avatar',
+    src: 'https://avatars.githubusercontent.com/u/240141476?v=4',
+    readmePath: 'https://avatars.githubusercontent.com/u/240141476?v=4',
+  },
+];
+
+export const DEFAULT_PROFILE_STATE: ProfileState = {
   name: 'Amos Anand',
   brand: 'Built by Amos',
   handle: 'BuiltByAmos-1801',
   motto: 'DESIGN · DEVELOP · GROW',
   tagline: 'Turning ideas into useful digital experiences.',
-  avatarUrl: '/images/AmosBBA.png',
-  altAvatarUrl: '/images/MainAuthorAmos.png',
+  avatarSource: '/images/AmosBBA.png',
+  readmeImageRef: './avatar.svg',
+  useAnimatedAvatarRing: true,
   typingLines: [
     "Hey, I'm Amos Anand",
     'Web Developer | Software Builder',
@@ -46,110 +102,126 @@ export const PROFILE = {
     website: 'https://builtwithamos.great-site.net/',
     github: 'https://github.com/BuiltByAmos-1801',
   },
+  aboutSummary:
+    "I'm Amos Anand, building under Built by Amos. I create responsive websites, practical business software and automation experiments. I enjoy learning by building real projects and improving them step by step.",
+  focusAreas: [
+    {
+      icon: 'globe',
+      title: 'Web development',
+      detail: 'Websites, dashboards and full-stack applications',
+    },
+    {
+      icon: 'layers',
+      title: 'Business software',
+      detail: 'CRM and operational workflows',
+    },
+    {
+      icon: 'bot',
+      title: 'AI & automation',
+      detail: 'Python services, Telegram workflows and API integrations',
+    },
+    {
+      icon: 'rocket',
+      title: 'Product building',
+      detail: 'SaaS ideas and tools for everyday business needs',
+    },
+  ],
+  techStack: [
+    { id: 'html', name: 'HTML5', category: 'Frontend', accent: '#E34F26' },
+    { id: 'css', name: 'CSS3', category: 'Frontend', accent: '#1572B6' },
+    { id: 'js', name: 'JavaScript', category: 'Frontend', accent: '#F7DF1E' },
+    { id: 'ts', name: 'TypeScript', category: 'Frontend', accent: '#3178C6' },
+    { id: 'react', name: 'React', category: 'Frontend', accent: '#61DAFB' },
+    { id: 'nextjs', name: 'Next.js', category: 'Frontend', accent: '#FFFFFF' },
+    { id: 'tailwind', name: 'Tailwind CSS', category: 'Frontend', accent: '#06B6D4' },
+    { id: 'python', name: 'Python', category: 'Backend & DB', accent: '#3776AB' },
+    { id: 'fastapi', name: 'FastAPI', category: 'Backend & DB', accent: '#009688' },
+    { id: 'nodejs', name: 'Node.js', category: 'Backend & DB', accent: '#339933' },
+    { id: 'appwrite', name: 'Appwrite', category: 'Backend & DB', accent: '#FD366E' },
+    { id: 'supabase', name: 'Supabase', category: 'Backend & DB', accent: '#3ECF8E' },
+    { id: 'mongodb', name: 'MongoDB', category: 'Backend & DB', accent: '#47A248' },
+    { id: 'sqlite', name: 'SQLite', category: 'Backend & DB', accent: '#60A5FA' },
+    { id: 'git', name: 'Git', category: 'Tools', accent: '#F05032' },
+    { id: 'github', name: 'GitHub', category: 'Tools', accent: '#E2E8F0' },
+    { id: 'vscode', name: 'VS Code', category: 'Tools', accent: '#007ACC' },
+  ],
+  featuredBuilds: [
+    {
+      number: '01',
+      title: 'BuiltByAmos CRM',
+      description:
+        'Partner onboarding, lead submissions, commission tracking and admin workflows.',
+      stack: ['Next.js', 'TypeScript', 'Supabase'],
+      url: 'https://github.com/BuiltByAmos-1801/BuiltByAmos_CRM',
+    },
+    {
+      number: '02',
+      title: 'AI Automation',
+      description:
+        'AI-assisted content generation with Telegram subscription and usage workflows.',
+      stack: ['Python', 'FastAPI', 'SQLAlchemy'],
+      url: 'https://github.com/BuiltByAmos-1801/AI-Automation',
+    },
+    {
+      number: '03',
+      title: 'Business Automation',
+      description:
+        'Backend workflows for lead collection, messaging, email and invoices.',
+      stack: ['Python', 'FastAPI', 'SQLite'],
+      url: 'https://github.com/BuiltByAmos-1801/Business_Automation_Tool',
+    },
+    {
+      number: '04',
+      title: 'FindMyDoor',
+      description:
+        'Rental marketplace prototype for property discovery and listings.',
+      stack: ['React', 'TypeScript', 'Vite', 'Appwrite'],
+      url: 'https://github.com/BuiltByAmos-1801/FindMyDoor-BuiltByAmos',
+    },
+    {
+      number: '05',
+      title: 'ShivamAutomobile',
+      description:
+        'Automobile workshop and spare-parts business web application.',
+      stack: ['Next.js', 'TypeScript', 'MongoDB'],
+      url: 'https://github.com/BuiltByAmos-1801/ShivamAutomobile',
+    },
+    {
+      number: '06',
+      title: 'Social Media Automation',
+      description:
+        'Telegram-led social media automation project and API experiments.',
+      stack: ['Python', 'FastAPI', 'Telegram'],
+      url: 'https://github.com/BuiltByAmos-1801/social-media-automation-bot',
+    },
+  ],
+  currentDirection: [
+    'Growing Built by Amos as a web and software development studio.',
+    'Creating useful business tools with simple, subscription-friendly workflows.',
+    'Exploring AI and automation to reduce repetitive work.',
+    'Learning by shipping projects and improving from feedback.',
+  ],
+  widgets: {
+    showProfileViews: true,
+    showMetricsSvg: true,
+    showGitHubStats: true,
+    showStreakStats: true,
+    showTrophies: true,
+    showActivityGraph: true,
+    showContributionSnake: true,
+  },
 };
 
-export const ABOUT_SUMMARY =
-  "I'm Amos Anand, building under Built by Amos. I create responsive websites, practical business software and automation experiments. I enjoy learning by building real projects and improving them step by step.";
-
-export const FOCUS_AREAS: FocusArea[] = [
-  {
-    icon: 'globe',
-    title: 'Web development',
-    detail: 'Websites, dashboards and full-stack applications',
-  },
-  {
-    icon: 'layers',
-    title: 'Business software',
-    detail: 'CRM and operational workflows',
-  },
-  {
-    icon: 'bot',
-    title: 'AI & automation',
-    detail: 'Python services, Telegram workflows and API integrations',
-  },
-  {
-    icon: 'rocket',
-    title: 'Product building',
-    detail: 'SaaS ideas and tools for everyday business needs',
-  },
-];
-
-export const TECH_STACK: TechItem[] = [
-  { id: 'html', name: 'HTML5', category: 'Frontend', accent: '#E34F26' },
-  { id: 'css', name: 'CSS3', category: 'Frontend', accent: '#1572B6' },
-  { id: 'js', name: 'JavaScript', category: 'Frontend', accent: '#F7DF1E' },
-  { id: 'ts', name: 'TypeScript', category: 'Frontend', accent: '#3178C6' },
-  { id: 'react', name: 'React', category: 'Frontend', accent: '#61DAFB' },
-  { id: 'nextjs', name: 'Next.js', category: 'Frontend', accent: '#FFFFFF' },
-  { id: 'tailwind', name: 'Tailwind CSS', category: 'Frontend', accent: '#06B6D4' },
-  { id: 'python', name: 'Python', category: 'Backend & DB', accent: '#3776AB' },
-  { id: 'fastapi', name: 'FastAPI', category: 'Backend & DB', accent: '#009688' },
-  { id: 'nodejs', name: 'Node.js', category: 'Backend & DB', accent: '#339933' },
-  { id: 'appwrite', name: 'Appwrite', category: 'Backend & DB', accent: '#FD366E' },
-  { id: 'supabase', name: 'Supabase', category: 'Backend & DB', accent: '#3ECF8E' },
-  { id: 'mongodb', name: 'MongoDB', category: 'Backend & DB', accent: '#47A248' },
-  { id: 'sqlite', name: 'SQLite', category: 'Backend & DB', accent: '#60A5FA' },
-  { id: 'git', name: 'Git', category: 'Tools', accent: '#F05032' },
-  { id: 'github', name: 'GitHub', category: 'Tools', accent: '#E2E8F0' },
-  { id: 'vscode', name: 'VS Code', category: 'Tools', accent: '#007ACC' },
-];
-
-export const FEATURED_BUILDS: FeaturedBuild[] = [
-  {
-    number: '01',
-    title: 'BuiltByAmos CRM',
-    description:
-      'Partner onboarding, lead submissions, commission tracking and admin workflows.',
-    stack: ['Next.js', 'TypeScript', 'Supabase'],
-    url: 'https://github.com/BuiltByAmos-1801/BuiltByAmos_CRM',
-  },
-  {
-    number: '02',
-    title: 'AI Automation',
-    description:
-      'AI-assisted content generation with Telegram subscription and usage workflows.',
-    stack: ['Python', 'FastAPI', 'SQLAlchemy'],
-    url: 'https://github.com/BuiltByAmos-1801/AI-Automation',
-  },
-  {
-    number: '03',
-    title: 'Business Automation',
-    description:
-      'Backend workflows for lead collection, messaging, email and invoices.',
-    stack: ['Python', 'FastAPI', 'SQLite'],
-    url: 'https://github.com/BuiltByAmos-1801/Business_Automation_Tool',
-  },
-  {
-    number: '04',
-    title: 'FindMyDoor',
-    description:
-      'Rental marketplace prototype for property discovery and listings.',
-    stack: ['React', 'TypeScript', 'Vite', 'Appwrite'],
-    url: 'https://github.com/BuiltByAmos-1801/FindMyDoor-BuiltByAmos',
-  },
-  {
-    number: '05',
-    title: 'ShivamAutomobile',
-    description:
-      'Automobile workshop and spare-parts business web application.',
-    stack: ['Next.js', 'TypeScript', 'MongoDB'],
-    url: 'https://github.com/BuiltByAmos-1801/ShivamAutomobile',
-  },
-  {
-    number: '06',
-    title: 'Social Media Automation',
-    description:
-      'Telegram-led social media automation project and API experiments.',
-    stack: ['Python', 'FastAPI', 'Telegram'],
-    url: 'https://github.com/BuiltByAmos-1801/social-media-automation-bot',
-  },
-];
-
-export const CURRENT_DIRECTION: string[] = [
-  'Growing Built by Amos as a web and software development studio.',
-  'Creating useful business tools with simple, subscription-friendly workflows.',
-  'Exploring AI and automation to reduce repetitive work.',
-  'Learning by shipping projects and improving from feedback.',
+export const EXTRA_TECH_OPTIONS: TechItem[] = [
+  { id: 'docker', name: 'Docker', category: 'Tools', accent: '#2496ED' },
+  { id: 'postgres', name: 'PostgreSQL', category: 'Backend & DB', accent: '#4169E1' },
+  { id: 'prisma', name: 'Prisma', category: 'Backend & DB', accent: '#E2E8F0' },
+  { id: 'firebase', name: 'Firebase', category: 'Backend & DB', accent: '#FFCA28' },
+  { id: 'graphql', name: 'GraphQL', category: 'Backend & DB', accent: '#E10098' },
+  { id: 'redis', name: 'Redis', category: 'Backend & DB', accent: '#DC382D' },
+  { id: 'vercel', name: 'Vercel', category: 'Tools', accent: '#FFFFFF' },
+  { id: 'figma', name: 'Figma', category: 'Tools', accent: '#F24E1E' },
+  { id: 'linux', name: 'Linux', category: 'Tools', accent: '#FCC624' },
 ];
 
 export const WORKFLOWS: WorkflowInfo[] = [
@@ -177,7 +249,8 @@ export const WORKFLOWS: WorkflowInfo[] = [
 ];
 
 export const LOCAL_SVG_ASSETS = [
-  { title: 'Hero Banner', path: '/assets/banner.svg', description: 'Glassmorphic Built by Amos Dashboard v3.0 banner' },
+  { title: 'Built by Amos Wordmark', path: '/images/built-by-amos-logo.svg', description: 'BA metallic gold & silver studio logo' },
+  { title: 'Hero Banner', path: '/assets/banner.svg', description: 'Glassmorphic Built by Amos banner' },
   { title: 'Core Capabilities', path: '/assets/skills.svg', description: 'Animated capability bars (Frontend, Backend, UI/UX, AI)' },
   { title: 'Animated Avatar', path: '/avatar.svg', description: 'Triple-ring rotating neon avatar frame' },
   { title: 'Typing Banner', path: '/assets/typing.svg', description: 'Cycling role highlights SVG' },
