@@ -5,7 +5,7 @@
   <br/>
   <img src="./images/built-by-amos-logo.svg" width="460" alt="BA | Built by Amos — Building digital experiences that drive business growth" />
   <br/><br/>
-  <img src="./avatar.svg" width="180" alt="Amos Anand — GitHub profile photo" />
+  <img src="./avatar.png" width="180" alt="Amos Anand — GitHub profile photo" />
   <br/><br/>
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2400&pause=700&color=60A5FA&center=true&vCenter=true&width=720&height=55&lines=Hey%2C+I'm+Amos+Anand;Web+Developer+%7C+Software+Builder;AI+Automation+%7C+SaaS+Explorer;Building+digital+experiences+that+drive+business+growth" alt="Animated introduction typing text" /></a>
   <br/>
