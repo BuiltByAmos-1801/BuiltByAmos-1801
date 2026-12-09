@@ -1,29 +1,45 @@
 <!-- Built by Amos | Futuristic developer profile -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=250&text=AMOS%20ANAND&fontSize=66&fontColor=ffffff&fontAlignY=39&desc=BUILT%20BY%20AMOS%20%7C%20DESIGN%20%E2%80%A2%20DEVELOP%20%E2%80%A2%20GROW&descSize=15&descAlignY=61&animation=fadeIn&color=0:020617,25:0f172a,55:1e3a8a,80:312e81,100:020617" width="100%" alt="Animated futuristic blue and violet Built by Amos banner" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=240&text=AMOS%20ANAND&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=BUILT%20BY%20AMOS%20%7C%20DESIGN%20%E2%80%A2%20DEVELOP%20%E2%80%A2%20GROW&descSize=15&descAlignY=61&animation=fadeIn&color=0:020617,25:0f172a,55:1e3a8a,80:312e81,100:020617" width="100%" alt="Animated futuristic blue and violet Built by Amos banner" />
   <br/>
-  <img src="https://avatars.githubusercontent.com/u/240141476?v=4" width="170" alt="Amos Anand — GitHub profile photo" />
+  <img src="./images/built-by-amos-logo.svg" width="460" alt="BA | Built by Amos — Building digital experiences that drive business growth" />
   <br/><br/>
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2400&pause=700&color=60A5FA&center=true&vCenter=true&width=700&height=55&lines=Hey%2C+I'm+Amos+Anand;Web+Developer+%7C+Software+Builder;AI+Automation+%7C+SaaS+Explorer;Building+digital+products+with+purpose" alt="Animated introduction typing text" /></a>
+  <img src="./avatar.svg" width="180" alt="Amos Anand — GitHub profile photo" />
+  <br/><br/>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2400&pause=700&color=60A5FA&center=true&vCenter=true&width=720&height=55&lines=Hey%2C+I'm+Amos+Anand;Web+Developer+%7C+Software+Builder;AI+Automation+%7C+SaaS+Explorer;Building+digital+experiences+that+drive+business+growth" alt="Animated introduction typing text" /></a>
   <br/>
   <a href="https://portfolio-nine-wine-pvfkm3d3dg.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-00B4D8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/BuiltByAmos-1801?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-111827?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
+  <a href="https://builtwithamos.great-site.net/"><img src="https://img.shields.io/badge/WEBSITE-BUILTWITHAMOS-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <img src="https://komarev.com/ghpvc/?username=BuiltByAmos-1801&style=for-the-badge&color=6366f1&label=PROFILE+VIEWS" alt="Profile views" />
   <br/><br/>
-  <i>Turning ideas into useful digital experiences.</i>
+  <i>Building digital experiences that drive business growth.</i>
 </div>
 
----
+<br/>
+<img src="./assets/divider.svg" width="100%" alt="Neon gradient divider" />
 
 ## ◈ About Me
 
-I'm **Amos Anand**, building under **Built by Amos**. I create responsive websites, practical business software and automation experiments. I enjoy learning by building real projects and improving them step by step.
+<table>
+  <tr>
+    <td width="55%" valign="top">
+      <p>I'm <b>Amos Anand</b>, building under <b>Built by Amos</b>. I create responsive websites, practical business software and automation experiments. I enjoy learning by building real projects and improving them step by step.</p>
+      <ul>
+        <li>🌐 <b>Web development</b> — websites, dashboards and full-stack applications</li>
+        <li>🧩 <b>Business software</b> — CRM and operational workflows</li>
+        <li>🤖 <b>AI &amp; automation</b> — Python services, Telegram workflows and API integrations</li>
+        <li>🚀 <b>Product building</b> — SaaS ideas and tools for everyday business needs</li>
+      </ul>
+    </td>
+    <td width="45%" valign="middle" align="center">
+      <img src="./assets/skills.svg" width="100%" alt="Core Capabilities Dashboard" />
+    </td>
+  </tr>
+</table>
 
-- 🌐 Web development — websites, dashboards and full-stack applications
-- 🧩 Business software — CRM and operational workflows
-- 🤖 AI & automation — Python services, Telegram workflows and API integrations
-- 🚀 Product building — SaaS ideas and tools for everyday business needs
+<img src="./assets/divider.svg" width="100%" alt="Neon gradient divider" />
 
 ## ◈ Tech Stack
 
@@ -31,6 +47,8 @@ I'm **Amos Anand**, building under **Built by Amos**. I create responsive websit
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,python,fastapi,nodejs,appwrite,supabase,mongodb,sqlite,git,github,vscode&perline=9" alt="Technologies used across selected projects" />
 </div>
 <p align="center"><sub>Technologies shown are drawn from my project work and experiments; individual repositories use different stacks.</sub></p>
+
+<img src="./assets/divider.svg" width="100%" alt="Neon gradient divider" />
 
 ## ◈ Featured Builds
 
@@ -74,6 +92,8 @@ I'm **Amos Anand**, building under **Built by Amos**. I create responsive websit
 </table>
 <p align="center"><sub>Selected repositories include prototypes and works in progress. Explore each repository for its current status.</sub></p>
 
+<img src="./assets/divider.svg" width="100%" alt="Neon gradient divider" />
+
 ## ◈ Live GitHub Metrics
 
 <div align="center">
@@ -105,6 +125,8 @@ I'm **Amos Anand**, building under **Built by Amos**. I create responsive websit
 </div>
 <p align="center"><sub>Snake animation is published by this repository's GitHub Actions workflow to the output branch.</sub></p>
 
+<img src="./assets/divider.svg" width="100%" alt="Neon gradient divider" />
+
 ## ◈ Current Direction
 
 - Growing **Built by Amos** as a web and software development studio.
@@ -118,7 +140,8 @@ I'm **Amos Anand**, building under **Built by Amos**. I create responsive websit
   <a href="https://builtwithamos.great-site.net/"><img src="https://img.shields.io/badge/WEBSITE-BUILTWITHAMOS-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://github.com/BuiltByAmos-1801"><img src="https://img.shields.io/badge/GITHUB-BUILTBYAMOS-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <br/><br/>
-  <b>BUILT BY AMOS</b><br/>
+  <img src="./images/built-by-amos-logo.svg" width="340" alt="Built by Amos" />
+  <br/>
   <sub>DESIGN · DEVELOP · GROW</sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:1e3a8a,100:312e81&height=130&section=footer&animation=fadeIn" width="100%" alt="Futuristic blue-purple footer wave" />

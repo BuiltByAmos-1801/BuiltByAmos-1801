@@ -42,8 +42,11 @@ ${right ? renderCell(right) : '    <td width="50%" valign="top"></td>'}
     rocket: '🚀',
   };
 
-  const focusMarkdown = profile.focusAreas
-    .map((area) => `- ${focusEmoji[area.icon] ?? '◈'} **${area.title}** — ${area.detail}`)
+  const focusHtml = profile.focusAreas
+    .map(
+      (area) =>
+        `        <li>${focusEmoji[area.icon] ?? '◈'} <b>${area.title}</b> — ${area.detail}</li>`,
+    )
     .join('\n');
 
   const directionMarkdown = profile.currentDirection
@@ -125,30 +128,44 @@ ${achievementBlocks.join('\n  <br/><br/>\n')}
 
   const avatarSrc = profile.readmeImageRef.trim() || './avatar.svg';
 
-  return `<!-- ${profile.brand} | Developer Profile -->
+  return `<!-- ${profile.brand} | Futuristic developer profile -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=250&text=${encodedName}&fontSize=66&fontColor=ffffff&fontAlignY=39&desc=${encodedSub}&descSize=15&descAlignY=61&animation=fadeIn&color=0:020617,25:0f172a,55:1e3a8a,80:312e81,100:020617" width="100%" alt="${profile.brand} banner" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=240&text=${encodedName}&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=${encodedSub}&descSize=15&descAlignY=61&animation=fadeIn&color=0:020617,25:0f172a,55:1e3a8a,80:312e81,100:020617" width="100%" alt="${profile.brand} banner" />
   <br/>
-  <img src="./images/built-by-amos-logo.svg" width="440" alt="Built by Amos — Building digital experiences that drive business growth" />
+  <img src="./images/built-by-amos-logo.svg" width="460" alt="BA | ${profile.brand} — ${profile.tagline}" />
   <br/><br/>
   <img src="${avatarSrc}" width="180" alt="${profile.name} — GitHub profile photo" />
   <br/><br/>
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2400&pause=700&color=60A5FA&center=true&vCenter=true&width=700&height=55&lines=${encodedTypingLines}" alt="Animated introduction typing text" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2400&pause=700&color=60A5FA&center=true&vCenter=true&width=720&height=55&lines=${encodedTypingLines}" alt="Animated introduction typing text" /></a>
   <br/>
   <a href="${profile.links.portfolio}"><img src="https://img.shields.io/badge/PORTFOLIO-00B4D8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="${profile.links.projects}"><img src="https://img.shields.io/badge/PROJECTS-111827?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>${profileViewsBadge}
+  <a href="${profile.links.projects}"><img src="https://img.shields.io/badge/PROJECTS-111827?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
+  <a href="${profile.links.website}"><img src="https://img.shields.io/badge/WEBSITE-BUILTWITHAMOS-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>${profileViewsBadge}
   <br/><br/>
   <i>${profile.tagline}</i>
 </div>
 
----
+<br/>
+<img src="./assets/divider.svg" width="100%" alt="Neon gradient divider" />
 
 ## ◈ About Me
 
-${profile.aboutSummary}
+<table>
+  <tr>
+    <td width="55%" valign="top">
+      <p>${profile.aboutSummary}</p>
+      <ul>
+${focusHtml}
+      </ul>
+    </td>
+    <td width="45%" valign="middle" align="center">
+      <img src="./assets/skills.svg" width="100%" alt="Core Capabilities Dashboard" />
+    </td>
+  </tr>
+</table>
 
-${focusMarkdown}
+<img src="./assets/divider.svg" width="100%" alt="Neon gradient divider" />
 
 ## ◈ Tech Stack
 
@@ -157,13 +174,19 @@ ${focusMarkdown}
 </div>
 <p align="center"><sub>Technologies shown are drawn from my project work and experiments; individual repositories use different stacks.</sub></p>
 
+<img src="./assets/divider.svg" width="100%" alt="Neon gradient divider" />
+
 ## ◈ Featured Builds
 
 <table>
 ${buildRows.join('\n')}
 </table>
 <p align="center"><sub>Selected repositories include prototypes and works in progress. Explore each repository for its current status.</sub></p>
+
+<img src="./assets/divider.svg" width="100%" alt="Neon gradient divider" />
 ${metricsSection}${analyticsSection}${achievementsSection}${snakeSection}
+<img src="./assets/divider.svg" width="100%" alt="Neon gradient divider" />
+
 ## ◈ Current Direction
 
 ${directionMarkdown}
@@ -174,7 +197,8 @@ ${directionMarkdown}
   <a href="${profile.links.website}"><img src="https://img.shields.io/badge/WEBSITE-BUILTWITHAMOS-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="${profile.links.github}"><img src="https://img.shields.io/badge/GITHUB-${encodeURIComponent(profile.brand.replace(/\s+/g, '').toUpperCase())}-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <br/><br/>
-  <b>${profile.brand.toUpperCase()}</b><br/>
+  <img src="./images/built-by-amos-logo.svg" width="340" alt="${profile.brand}" />
+  <br/>
   <sub>${profile.motto}</sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:1e3a8a,100:312e81&height=130&section=footer&animation=fadeIn" width="100%" alt="Futuristic blue-purple footer wave" />

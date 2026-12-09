@@ -86,7 +86,7 @@ export const DEFAULT_PROFILE_STATE: ProfileState = {
   brand: 'Built by Amos',
   handle: 'BuiltByAmos-1801',
   motto: 'DESIGN · DEVELOP · GROW',
-  tagline: 'Turning ideas into useful digital experiences.',
+  tagline: 'Building digital experiences that drive business growth.',
   avatarSource: '/images/AmosBBA.png',
   readmeImageRef: './avatar.svg',
   useAnimatedAvatarRing: true,
@@ -94,7 +94,7 @@ export const DEFAULT_PROFILE_STATE: ProfileState = {
     "Hey, I'm Amos Anand",
     'Web Developer | Software Builder',
     'AI Automation | SaaS Explorer',
-    'Building digital products with purpose',
+    'Building digital experiences that drive business growth',
   ],
   links: {
     portfolio: 'https://portfolio-nine-wine-pvfkm3d3dg.vercel.app/',

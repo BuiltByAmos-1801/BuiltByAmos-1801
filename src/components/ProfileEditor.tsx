@@ -661,6 +661,14 @@ export function ProfileEditor({
               </p>
             </div>
             <div className="flex flex-wrap gap-2">
+              <a
+                href="/images/built-by-amos-logo.svg"
+                download="built-by-amos-logo.svg"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-900 px-3.5 py-2 text-xs font-semibold text-slate-200 transition hover:border-blue-500"
+              >
+                <Download className="h-3.5 w-3.5" />
+                Download Logo SVG
+              </a>
               <button
                 type="button"
                 onClick={downloadAvatar}
